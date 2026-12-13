@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Data, checkpoints and generated outputs
+data/
+results/
+results_*/
+/figures_*/
+/figs/
+logs/
+*.zip
+*.pt
+*.pth
+*.npz
+*.npy
+*.parquet
+*.log
+
+# Local backups of superseded code
+.legacy_v1/
+
+# Private research material: third-party papers, the internal study plan and notes
+docs/
+
+# Environments
+venv/
+.venv/
+env/
+.env
+
+# IDE and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+.ipynb_checkpoints/
